@@ -13,3 +13,6 @@ $ git checkout master
 $ git tag -a v1.2.0 -m "说明信息"
 1. 推送到远程
 $ git push origin v1.2.0
+
+# 显示分支关系图
+$ git log --graph --decorate --oneline --simplify-by-decoration --all
