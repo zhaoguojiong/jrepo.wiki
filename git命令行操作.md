@@ -1,3 +1,7 @@
+# 创建分支、并推送到远程
+1. $ git branch release_2.1.0
+1. $ git push --set-upstream origin release_2.1.0
+
 # 合并分支
 1. 切换到目标分支
 $ git checkout master
