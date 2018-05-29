@@ -20,3 +20,10 @@ $ git push origin v1.2.0
 
 # 显示分支关系图
 $ git log --graph --decorate --oneline --simplify-by-decoration --all
+
+# 删除本地分支
+$ git branch -d branch-name
+
+# 删除远程分支
+$ git branch -r -d origin/branch-name
+$ git push origin :branch-name
